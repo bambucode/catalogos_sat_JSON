@@ -2616,6 +2616,14 @@
     "fechaFinDeVigencia": ""
   },
   {
+    "c_Aduana": "02",
+    "patente": "6180",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "04-12-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
     "c_Aduana": "05",
     "patente": "0706",
     "ejercicio": "2014",
@@ -33073,6 +33081,14 @@
   },
   {
     "c_Aduana": "16",
+    "patente": "1077",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "18-12-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "16",
     "patente": "1158",
     "ejercicio": "2026",
     "cantidad": "999999",
@@ -40273,6 +40289,14 @@
   },
   {
     "c_Aduana": "16",
+    "patente": "1854",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "20-11-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "16",
     "patente": "1856",
     "ejercicio": "2021",
     "cantidad": "999999",
@@ -40949,6 +40973,14 @@
     "ejercicio": "2026",
     "cantidad": "999999",
     "fechaInicioDeVigencia": "01-01-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "16",
+    "patente": "1930",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "20-11-2026",
     "fechaFinDeVigencia": ""
   },
   {
@@ -83725,6 +83757,14 @@
     "ejercicio": "2026",
     "cantidad": "999999",
     "fechaInicioDeVigencia": "01-01-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "19",
+    "patente": "1612",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "20-11-2026",
     "fechaFinDeVigencia": ""
   },
   {
@@ -126537,10 +126577,26 @@
   },
   {
     "c_Aduana": "24",
+    "patente": "1954",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "18-12-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "24",
     "patente": "2018",
     "ejercicio": "2026",
     "cantidad": "999999",
     "fechaInicioDeVigencia": "18-09-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "24",
+    "patente": "2021",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "18-12-2026",
     "fechaFinDeVigencia": ""
   },
   {
@@ -153181,6 +153237,14 @@
     "ejercicio": "2025",
     "cantidad": "999999",
     "fechaInicioDeVigencia": "01-01-2025",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "24",
+    "patente": "3574",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "20-11-2026",
     "fechaFinDeVigencia": ""
   },
   {
@@ -213881,6 +213945,14 @@
   },
   {
     "c_Aduana": "33",
+    "patente": "1947",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "04-12-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "33",
     "patente": "3040",
     "ejercicio": "2008",
     "cantidad": "999999",
@@ -232845,6 +232917,14 @@
     "ejercicio": "2026",
     "cantidad": "999999",
     "fechaInicioDeVigencia": "01-01-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "40",
+    "patente": "1893",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "20-11-2026",
     "fechaFinDeVigencia": ""
   },
   {
@@ -316841,6 +316921,14 @@
   },
   {
     "c_Aduana": "47",
+    "patente": "3594",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "20-11-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "47",
     "patente": "3595",
     "ejercicio": "2007",
     "cantidad": "999999",
@@ -334821,6 +334909,14 @@
     "ejercicio": "2026",
     "cantidad": "999999",
     "fechaInicioDeVigencia": "01-01-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "48",
+    "patente": "1749",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "04-12-2026",
     "fechaFinDeVigencia": ""
   },
   {
@@ -415401,6 +415497,14 @@
   },
   {
     "c_Aduana": "80",
+    "patente": "1954",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "18-12-2026",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "80",
     "patente": "2018",
     "ejercicio": "2026",
     "cantidad": "999999",
@@ -431341,6 +431445,14 @@
     "ejercicio": "2025",
     "cantidad": "999999",
     "fechaInicioDeVigencia": "01-01-2025",
+    "fechaFinDeVigencia": ""
+  },
+  {
+    "c_Aduana": "80",
+    "patente": "3574",
+    "ejercicio": "2026",
+    "cantidad": "999999",
+    "fechaInicioDeVigencia": "20-11-2026",
     "fechaFinDeVigencia": ""
   },
   {
