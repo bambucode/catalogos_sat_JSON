@@ -189,12 +189,12 @@
   {
     "rangoOFijo": "Rango",
     "minimo": "00",
-    "maximo": "72.1605",
+    "maximo": "74.9531",
     "impuesto": "IEPS",
     "factor": "Cuota",
     "traslado": "Sí",
     "retencion": "Sí",
-    "fechaInicioDeVigencia": "01-01-2026",
+    "fechaInicioDeVigencia": "01-01-2027",
     "fechaFinDeVigencia": ""
   },
   {

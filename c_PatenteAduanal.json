@@ -7310,8 +7310,18 @@
     "finDeVigenciaDeLaPatente": ""
   },
   {
+    "c_PatenteAduanal": "1954",
+    "inicioDeVigenciaDeLaPatente": "06-11-2026",
+    "finDeVigenciaDeLaPatente": ""
+  },
+  {
     "c_PatenteAduanal": "2018",
     "inicioDeVigenciaDeLaPatente": "08-09-2026",
+    "finDeVigenciaDeLaPatente": ""
+  },
+  {
+    "c_PatenteAduanal": "2021",
+    "inicioDeVigenciaDeLaPatente": "30-11-2026",
     "finDeVigenciaDeLaPatente": ""
   },
   {
@@ -16572,6 +16582,11 @@
   {
     "c_PatenteAduanal": "6178",
     "inicioDeVigenciaDeLaPatente": "06-11-2025",
+    "finDeVigenciaDeLaPatente": ""
+  },
+  {
+    "c_PatenteAduanal": "6180",
+    "inicioDeVigenciaDeLaPatente": "06-03-2026",
     "finDeVigenciaDeLaPatente": ""
   },
   {
